@@ -4,7 +4,8 @@
 # Как устроен анализатор - компоненты и программа
 Модули входящие в его состав
 * Барометр-BMP180
-* Анализатор углекислого газа -Z19B 
+* Анализатор углекислого газа MQ-2
+* 
 * Цель Создание атмосферного анализатора который будет показывать состав атмосферы и отклонения также его пригодность для дыхания.Создание атмосферного анализатора на космических станциях поможет выявить утечку газа,разгерметизацию и пожар будучи не находясь в опасной зоне
 * Функции 
  * Космос
@@ -25,6 +26,8 @@ https://iarduino.ru/shop/Sensory-Datchiki/barometr-gy-68-datchik-atmosfernogo-da
 https://ru.aliexpress.com/item/32985374826.html?spm=a2g0o.productlist.0.0.183b6a37lFtx0r&s=p&algo_pvid=670df7ee-948b-488f-b544-498f5b3ea216&algo_expid=670df7ee-948b-488f-b544-498f5b3ea216-0&btsid=0571fa35-848f-4cca-a8b2-186d2caa3aba&ws_ab_test=searchweb0_0,searchweb201602_2,searchweb201603_52
 
 https://wiki.iarduino.ru/page/Trema-Set-Shield/
+
+Углекислый газ датчик https://iarduino.ru/shop/Sensory-Datchiki/datchik-gaza-mq-2-trema-modul-v2-0.html
 
 
 
