@@ -24,6 +24,9 @@ https://iarduino.ru/shop/Sensory-Datchiki/barometr-gy-68-datchik-atmosfernogo-da
 
 https://ru.aliexpress.com/item/32985374826.html?spm=a2g0o.productlist.0.0.183b6a37lFtx0r&s=p&algo_pvid=670df7ee-948b-488f-b544-498f5b3ea216&algo_expid=670df7ee-948b-488f-b544-498f5b3ea216-0&btsid=0571fa35-848f-4cca-a8b2-186d2caa3aba&ws_ab_test=searchweb0_0,searchweb201602_2,searchweb201603_52
 
+https://wiki.iarduino.ru/page/Trema-Set-Shield/
+
+
 
 
 
