@@ -30,7 +30,7 @@ https://ru.aliexpress.com/item/32985374826.html?spm=a2g0o.productlist.0.0.183b6a
 https://wiki.iarduino.ru/page/Trema-Set-Shield/
 
 Углекислый газ датчик https://iarduino.ru/shop/Sensory-Datchiki/datchik-gaza-mq-2-trema-modul-v2-0.html
-Расширитель https://wiki.iarduino.ru/page/Trema-Set-Shield/
+Расширитель https://iarduino.ru/shop/Expansion-payments/trema-set-shield.html
 
 
 
